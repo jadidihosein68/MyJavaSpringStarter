@@ -17,3 +17,51 @@ git clone https://github.com/mosh-hamedani/spring-api-starter
 
 cd spring-api
 ```
+
+
+
+## how to run in vs code ? 
+./mvnw spring-boot:run
+
+## hosted on 
+http://localhost:8080/
+
+
+
+
+
+
+
+## notes : 
+
+## SPRING MVC 
+
+
+Request : 
+MEthod, URL, Headers, Body, 
+
+Respoince : 
+Status code, Headers, body, 
+
+
+Server side rendering SSR -> server render and sent, for old application 
+Client side rendering CSR -> server send the data and client render 
+
+API to commujnicate app with each others. 
+Sprintbot can create both SSR and CSR 
+
+SpringMVC : model view and controler. 
+
+## Template engine : 
+a tool that allows to create dynamic web pages by embedding variables and logic inside html files. 
+JSP 
+Freemaker
+Mustache
+Thymeleaf 
+
+
+
+
+# how to add new startup to POM ? 
+
+use alt + insert in intellejj
